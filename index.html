@@ -3,35 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIDynSys Research Group</title>
-<style>
-  body { margin: 0; font: 17px/1.6 system-ui, sans-serif; color: #1c2b33; background: #fff; }
-  header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
-  header { padding-top: 64px; }
-  h1 { font-size: 2.5rem; line-height: 1.15; margin: 0 0 12px; }
-  h2 { font-size: 1.35rem; margin: 48px 0 8px; }
-  nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 24px; }
-  a { color: #0b6275; }
-  footer { margin-top: 64px; padding-bottom: 32px; font-size: 0.9rem; color: #55656d; }
-</style>
+<title>Dynamical Systems and AI Research Group</title>
+<meta name="description" content="We study dynamical systems, complex networks, and build ML tools that facilitate dynamic data analysis and learning.">
+<link rel="icon" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
 </head>
 <body>
-<header>
-  <h1>AIDynSys Research Group</h1>
-  <p>[One sentence describing what the group studies.]</p>
-  <nav>
-    <a href="#research">Research</a>
-    <a href="#people">People</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<header class="bar"><div class="wrap"><a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="28" height="28">DS&amp;AI</a>
+<nav id="menu"><a href="index.html#research">Research</a><a href="index.html#projects">Projects</a><a href="index.html#publications">Publications</a><a href="index.html#people">People</a><a href="index.html#news">News</a><a href="index.html#resources">Resources</a><a href="index.html#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
 <main>
-  <section id="research"><h2>Research</h2><p>[Research areas and projects.]</p></section>
-  <section id="people"><h2>People</h2><p>[Group members and roles.]</p></section>
-  <section id="publications"><h2>Publications</h2><p>[Selected papers.]</p></section>
-  <section id="contact"><h2>Contact</h2><p>[Email and office address.]</p></section>
+<div class="wrap hero"><div><h1>Dynamical Systems and AI Research Group</h1><p>We study dynamical systems, complex networks, and build ML tools that facilitate dynamic data analysis and learning.</p><div class="row"><a class="btn p" href="#projects">See our projects</a><a class="btn" href="#publications">Browse publications</a></div></div>
+<div><div class="row tabs" id="sim-tabs" role="group" aria-label="Choose a simulation"></div><div class="sim" id="sim"></div></div></div>
+<div class="wrap"><dl class="stats" id="stats"></dl></div>
+<section class="s" id="research"><div class="wrap"><h2>Research</h2><p class="sub">Choose an area to see its most recent work.</p><div class="two"><div class="areas" id="areas"></div><div id="area" aria-live="polite"></div></div></div></section>
+<section class="s" id="projects"><div class="wrap"><h2>Funded projects</h2><p class="sub">Open a project to try its simulation and read about the work.</p><div class="proj" id="proj"></div>
+<h3 class="g">Student-led work</h3><div class="feat">
+<a href="projects/infospread/index.html"><h3>Information Spread Control</h3><p>Planning and learning methods for controlling misinformation propagation in social networks.</p><span class="meta">Student lead: Bharath Muppasani</span></a>
+<a href="projects/ontology/index.html"><h3>Planning Ontology &amp; Explainability</h3><p>Ontology-driven representations for planning knowledge and multi-agent path finding.</p><span class="meta">Student lead: Bharath Muppasani</span></a>
+<a href="projects/himapf/index.html"><h3>HI-MAPF Coordination</h3><p>Resource-efficient multi-agent path finding validated on TurtleBot4 hardware.</p><span class="meta">Student lead: Bharath Muppasani</span></a></div>
+<h3 class="g">Earlier work</h3><div class="works"><a href="https://link.springer.com/article/10.1007/s10115-021-01578-0"><img src="img/works/Cluster.webp" alt="" loading="lazy">Nested two-stage clustering algorithm for dietary pattern analysis</a><a href="https://ieeexplore.ieee.org/abstract/document/9668942"><img src="img/works/Reservoir.webp" alt="" loading="lazy">Reservoir networks: Interpretable design</a><a href="https://www.sciencedirect.com/science/article/abs/pii/S0893608020300022"><img src="img/works/Game.svg" alt="" loading="lazy">Game-theoretic approaches to learning-based control synthesis</a><a href="https://ieeexplore.ieee.org/abstract/document/8951268"><img src="img/works/Learning.webp" alt="" loading="lazy">Reinforcement learning for model learning and knowledge sharing</a><a href="https://link.springer.com/article/10.1007/s10827-019-00723-7"><img src="img/works/Neuron.webp" alt="" loading="lazy">Inferring dynamics of single neuron from in vitro recordings</a><a href="https://www.nature.com/articles/s41598-020-69640-5"><img src="img/works/Projection.webp" alt="" loading="lazy">Distributed optimization: Parallel residual projection</a><a href="https://ieeexplore.ieee.org/abstract/document/8027115"><img src="img/works/Systems.svg" alt="" loading="lazy">Event-driven learning and control for cyber-physical systems</a><a href="https://arxiv.org/abs/2009.02646"><img src="img/works/Data.webp" alt="" loading="lazy">Data-driven ensemble control systems</a></div></div></section>
+<section class="s" id="publications"><div class="wrap"><h2>Publications</h2><p class="sub">Select a year in the chart to filter. <a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a></p><div class="years" id="years" role="group" aria-label="Publications per year"></div>
+<div class="row filt"><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"><select id="kind" aria-label="Type"></select><select id="parea" aria-label="Research area"></select><button class="chip" id="clear" hidden>Clear filters</button></div><p class="meta" id="count" aria-live="polite"></p><ul class="list" id="pubs"></ul><button class="btn more" id="pmore"></button></div></section>
+<section class="s" id="people"><div class="wrap"><h2>People</h2><div class="lead" style="margin-top:24px"><img src="img/team/vignesh.webp" alt="Vignesh Narayanan" width="360" height="360"><div><h3>Vignesh Narayanan</h3>Assistant Professor, group lead<br>AI Institute<br>Computer Science and Engineering<br>Carolina Autism and Neurodevelopment Research Center<br>University of South Carolina<br><a href="mailto:vignar@sc.edu">vignar@sc.edu</a></div><div><h3>Past affiliations</h3><ul><li>Postdoctoral Associate, Electrical and Systems Engineering, Washington University in St. Louis: <a href="https://www.ese.wustl.edu/~jsli/AMLab/Home.html">Applied Mathematics Lab</a> and <a href="https://braindynamics.engineering.wustl.edu/">Brain Dynamics and Control Research Group</a></li><li>Graduate Research Assistant, Missouri S&amp;T: Embedded Control Systems and Networking Laboratory</li></ul></div></div>
+<div class="row" id="ptabs" style="margin-bottom:24px"><button class="chip">Current students</button><button class="chip">Past collaborators</button></div><div class="team" id="team"></div><ul class="list" id="past" hidden></ul></div></section>
+<section class="s" id="news"><div class="wrap"><h2>News</h2><div class="row" id="ntabs" role="group" aria-label="Filter news" style="margin:20px 0 12px"></div><ul class="list news" id="nlist"></ul><button class="btn more" id="nmore">Show older news</button></div></section>
+<section class="s" id="resources"><div class="wrap"><h2>Resources</h2><div class="res" style="margin-top:28px"><div><h3>Book</h3><ul><li><a href="book.html">Optimal Event-Triggered Control Using Adaptive Dynamic Programming</a></li></ul></div>
+<div><h3>Events</h3><ul><li><a href="https://ai4society.github.io/ICAPS26-planning-ontology-tutorial/website/index.html">Tutorial: Planning Ontology - Knowledge Representation and Explainable Planning (ICAPS 2026)</a></li><li><a href="special-session.html">Special session at WCCI 2026</a></li><li><a href="https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=82851">Minisymposium, SIAM Conference on Applications of Dynamical Systems, 2025</a></li><li><a href="https://2025.ijcnn.org/authors/special-sessions#session-3-81">Special session at IJCNN 2025</a></li><li><a href="https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=80588">Minisymposium, SIAM Conference on Mathematics of Data Science, 2024</a></li></ul></div>
+<div><h3>Courses</h3><ul><li>Optimization, CSCE 590<span class="meta">Spring 2026, 2024, 2022</span></li><li>Neural Networks and their Applications, CSCE 584<span class="meta">Fall 2025</span></li><li>Neural Networks and their Applications, CSCE 790<span class="meta">Fall 2024, 2023, 2022, 2021</span></li><li>Data Structures and Algorithms, CSCE 350H<span class="meta">Spring 2025, 2023</span></li></ul></div><div><h3>Seminars and lectures (video)</h3><ul><li><a href="https://www.youtube.com/watch?v=Sn0FFTsTqXM">Expressive &amp; Flexible Simulation of Information Spread Strategies in Social Networks Using Planning</a></li><li><a href="https://www.youtube.com/watch?v=rBWc8qkIQ58">Sensing the Future: Unveiling the Benefits and Risks of Sensing in Cyber-Physical Security</a></li><li><a href="https://www.youtube.com/watch?v=x38zCtH95AY">From Neural Certificates to Certificate-carrying RL in Large-Scale Autonomy Design</a></li><li><a href="https://www.youtube.com/watch?v=Zg7CydcOEJw">Neuromorphic Computing: Bridging the gap between Nanoelectronics, Neuroscience and Machine Learning</a></li><li><a href="https://www.youtube.com/watch?v=J8-1TuoHj64">Data Annotation for Pervasive Sensing Systems: Challenges and Opportunities</a></li><li><a href="https://www.youtube.com/watch?v=eLSxzgDpdc8">Designing Quantum Programming Languages with Types</a></li><li><a href="https://www.youtube.com/watch?v=UC_dfK82qyc">Bring IoT into Daily Life</a></li><li><a href="https://www.youtube.com/watch?v=6yORInrgFlM">Towards Automotive radar networks for enhanced detection/cognition</a></li><li><a href="https://www.youtube.com/watch?v=YhLg0VoKxeg">Trustworthy Artificial Intelligence Using Knowledge-powered CREST Framework</a></li><li><a href="https://www.youtube.com/watch?v=IlvrrXqtb-E">Resource-Aware ADP and RL for Optimal Control of Dynamic Cyber-Physical Systems</a></li><li><a href="https://www.youtube.com/watch?v=nIGMevN_3WQ">Doing AI Research in the Age of ChatGPT - Has Anything Changed?</a></li></ul></div>
+<div><h3>Datasets and code</h3><ul><li><a href="https://archive.ics.uci.edu/">UCI Machine Learning Repository</a></li><li><a href="https://www.kaggle.com/">Kaggle Datasets</a></li></ul></div><div><h3>Learning</h3><ul><li><a href="https://arxiv.org/">arXiv</a></li><li><a href="https://stackoverflow.com/">Stack Overflow</a></li><li><a href="https://www.coursera.org/">Coursera: ML and AI courses</a></li><li><a href="https://www.fast.ai/">fast.ai: Practical deep learning</a></li></ul></div></div></div></section>
+<section class="s" id="contact"><div class="wrap"><h2>Visit us</h2><p>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</p><p><a href="mailto:vignar@sc.edu">vignar@sc.edu</a></p><div class="row"><a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><a class="btn" href="https://linkedin.com/in/vignar">LinkedIn</a><a class="btn" href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div></div></section>
 </main>
-<footer>AIDynSys Research Group</footer>
+<footer class="foot"><div class="wrap"><span>Dynamical Systems and AI Research Group, University of South Carolina</span><a href="index.html">Home</a></div></footer>
+<script src="data/site.js"></script>
+<script src="data/publications.js"></script>
+<script src="data/news.js"></script>
+<script src="js/sims.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
