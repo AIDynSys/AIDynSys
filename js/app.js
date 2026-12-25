@@ -5,17 +5,18 @@ const item=p=>`<li><span class="pt">${E(p.t)}</span><small>${E(p.a)}</small><sma
 const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 /* project detail page */
 if($('project')){const p=PROJECTS.find(x=>x.id===new URLSearchParams(location.search).get('id'))||PROJECTS[0];document.title=p.title+' | AIDynSys';
- const rel=p.pubs.map(k=>P.find(q=>q.t.startsWith(k))).filter(Boolean);
+ const rel=p.pubs.map(k=>{const m=P.filter(q=>q.t.startsWith(k));return m.find(q=>q.k!=='Preprint')||m[0]}).filter(Boolean);
  $('project').innerHTML=`<p><a href="research.html">All projects</a></p><h1 style="font-size:clamp(1.8rem,3.4vw,2.7rem)">${E(p.title)}</h1><p class="sub">Sponsor: ${E(p.sponsor)}</p><div class="figbox">${FIGS(p.id)}</div><div class="two" style="margin-top:48px"><div><h2>Team</h2><ul>${p.team.map(t=>`<li>${E(t)}</li>`).join('')}</ul>${p.links.map(l=>`<p><a href="${E(l[1])}">${E(l[0])}</a></p>`).join('')}<div class="logos">${p.logos.map(l=>`<img src="img/logos/${l}.webp" alt="${l} logo">`).join('')}</div></div><div><h2>Overview</h2>${p.text.map(t=>`<p>${E(t)}</p>`).join('')}${p.points?`<ul>${p.points.map(t=>`<li>${E(t)}</li>`).join('')}</ul>`:''}<h2 style="margin-top:40px">Selected publications</h2><ul class="list">${rel.map(item).join('')}${(p.more||[]).map(t=>`<li>${E(t)}</li>`).join('')}</ul></div></div>`;
  return}
 const day=n=>`<li><time class="meta" datetime="${n.d}">${new Date(n.d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</time><span>${n.h}</span></li>`;
 /* home page: change the ids to feature other projects */
-if($('funded'))$('funded').innerHTML=PROJECTS.map(p=>`<li><a href="project.html?id=${p.id}">${E(p.title)}</a><span class="meta">${E(p.sponsor)}</span></li>`).join('');
+const split=f=>[['Ongoing',PROJECTS.filter(p=>!p.done)],['Completed',PROJECTS.filter(p=>p.done)]].filter(g=>g[1].length).map(f).join('');
+if($('funded'))$('funded').innerHTML=split(([n,l])=>`<h3 class="st">${n}</h3><ul class="list fund">${l.map(p=>`<li><a href="project.html?id=${p.id}">${E(p.title)}</a><span class="meta">${E(p.sponsor)}</span></li>`).join('')}</ul>`);
 if($('latest'))$('latest').innerHTML=NEWS.slice(0,4).map(day).join('');
 /* research */
 if($('areas'))$('areas').innerHTML=AREAS.map(a=>`<div><h3>${E(a[0])}</h3><p>${E(a[1])}</p><a href="publications.html?area=${encodeURIComponent(a[0])}">${P.filter(p=>p.r.includes(a[0])).length} publications</a></div>`).join('');
 /* projects */
-if($('proj')){$('proj').innerHTML=PROJECTS.map(p=>`<a href="project.html?id=${p.id}">${FIGS(p.id)}<div><h3>${E(p.title)}</h3><span class="meta">${E(p.sponsor)}</span><p>${E(p.short)}</p></div></a>`).join('')}
+if($('proj')){$('proj').innerHTML=split(([n,l])=>`<h3 class="st">${n}</h3><div class="proj${l.length%2?' odd':''}">${l.map(p=>`<a href="project.html?id=${p.id}">${FIGS(p.id)}<div><h3>${E(p.title)}</h3><span class="meta">${E(p.sponsor)}</span><p>${E(p.short)}</p></div></a>`).join('')}</div>`)}
 /* publications */
 if($('pubs')){const ask=new URLSearchParams(location.search),want=ask.get('area');let F={q:ask.get('q')||'',k:'',r:AREAS.some(a=>a[0]===want)?want:'',y:0},all=false;const kinds=[...new Set(P.map(p=>p.k))],ys=P.map(p=>p.y).filter(Boolean),y0=Math.min(...ys),y1=Math.max(...ys);
 $('kind').innerHTML='<option value="">All types</option>'+kinds.map(k=>`<option>${k}</option>`).join('');$('parea').innerHTML='<option value="">All areas</option>'+AREAS.map(a=>`<option>${E(a[0])}</option>`).join('');

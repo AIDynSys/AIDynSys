@@ -1,10 +1,10 @@
-// Projects, research areas and people. Edit text here; the pages rebuild themselves.
+// Projects, research areas and people. Add done:true to a project to list it under Completed. Edit text here; the pages rebuild themselves.
 window.PROJECTS = [
-  { id:'competition', title:'Information Competition Simulator', sponsor:'ARLIS, DoD', logos:['ARLIS'],
+  { id:'competition', done:true, title:'Information Competition Simulator', sponsor:'ARLIS, DoD', logos:['ARLIS'],
     short:'A digital twin for how information spreads and opinions form in networks.',
     text:['Examining the dynamics of information dissemination and the formation of opinions within networks holds significant importance. The overarching goal of this project is to construct a versatile and authentic simulator (i.e., a “digital twin”), designed to comprehend the propagation of information in dynamic environments. The project integrates theories of multi-agent systems and dynamic planning with knowledge graphs to build an interpretable and dynamic information environment.'],
     team:['Michael Huhns, UofSC','Vignesh Narayanan, UofSC','Biplav Srivastava, UofSC'],
-    pubs:['Towards effective planning strategies','Expressive and flexible simulation','Modeling and steering multi-dimensional'], links:[['Information spread control: detailed page','projects/infospread/index.html']] },
+    pubs:['On generalized planning for controlling','Towards effective planning strategies','Expressive and flexible simulation','Information competition simulator','Modeling and steering multi-dimensional'], links:[['Information spread control: detailed page','projects/infospread/index.html']] },
   { id:'vulnerability', title:'Vulnerability Characterization of Learning-Based Controllers in Networked Cyber-Physical Systems', sponsor:'NSF', logos:['NSF'],
     short:'How manipulated rewards mislead learning-based controllers, and how to detect it.',
     text:['The primary goals of the collaborative project are to develop a) a real-time reward manipulation scheme for learning-based controllers, b) multi-level attack schemes on reward signals in a distributed control architecture for CPS, and c) data-enabled strategies for their detection.'],
@@ -19,7 +19,7 @@ window.PROJECTS = [
     points:['modeling the dynamics of human-robot collaboration;','addressing scalability and data-related challenges in human-in-the-loop CPS using learning-based methods; and','designing robust adaptation and control strategies to safely and effectively guide these collaborative systems toward desired outcomes.'],
     team:['Vignesh Narayanan, UofSC','Sarangapani Jagannathan, MST-Rolla'], pubs:['Iterative reservoir computing','Towards effective planning strategies'],
     more:['Ganie, I. and Jagannathan, S., 2025. Online learning-driven human intent estimation and control for human-robot interaction. Proceedings of the American Control Conference. IEEE.'], links:[] },
-  { id:'eager', title:'EAGER: Knowledge-guided Neurosymbolic AI with Guardrails for Safe Virtual Health Assistants', sponsor:'NSF', logos:['NSF'],
+  { id:'eager', done:true, title:'EAGER: Knowledge-guided Neurosymbolic AI with Guardrails for Safe Virtual Health Assistants', sponsor:'NSF', logos:['NSF'],
     short:'Virtual health assistants that follow clinical guidelines and explain themselves.',
     text:['The overall objective of this project is to enhance the safety and reliability of generative AI systems, specifically virtual health assistants (VHAs) in healthcare, by integrating clinical process knowledge through Knowledge Graphs (KGs). The project aims to produce safety-constrained VHAs that adhere to medical guidelines, providing understandable explanations for users. Beyond healthcare, the research contributes to the broader field of AI by advancing neurosymbolic AI techniques, fostering collaboration between humans and AI, and promoting transferability to safety-critical domains.'],
     team:['Amit Sheth (PI)','Vignesh Narayanan (Co-PI)'], pubs:['Process knowledge-infused learning','Learning to automate follow-up'], links:[['Project wiki','https://wiki.aiisc.ai/index.php?title=EAGER:_Knowledge-guided_neurosymbolic_AI_with_guardrails_for_safe_virtual_health_assistants'],['NSF award 2335967','https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335967&HistoricalAwards=false']] }
