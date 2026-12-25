@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stealthy Reward Poisoning in Learning-Based Control | AIDynSys</title>
+<meta name="description" content="How an adversary who edits only the reward signal can steer a learned controller while the system stays stable and the training checks see nothing.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stealthy Reward Poisoning in Learning-Based Control | AIDynSys">
+<meta property="og:description" content="How an adversary who edits only the reward signal can steer a learned controller while the system stays stable and the training checks see nothing.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=7b921b42">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Reinforcement Learning</span><span class="project-tag">Optimal Control</span><span class="project-tag">Cyber-Physical Security</span></div>
+<h1 class="project-title">Stealthy Reward Poisoning in Learning-Based Control</h1>
+<p class="project-subtitle">How an adversary who edits only the reward signal can steer a learned controller while the system stays stable and the training checks see nothing.</p>
+<p class="project-authors">Vignesh Narayanan, Avimanyu Sahoo (University of Alabama in Huntsville)</p>
+<div class="project-badge-list"><span class="project-badge">IEEE CDC 2026</span><span class="project-badge">NSF 2337998 and 2337999</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="#overview">Overview</a><a class="project-link-button" href="#results">Results</a><a class="project-link-button" href="#example">Example</a><a class="project-link-button" href="#publications">Publication</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>Many controllers now learn from data and a reward signal. If the reward is computed or stored on a less protected path than the control loop itself, an adversary could change what the controller learns without touching the sensors or actuators. This work asks how much damage such an adversary can do, how visible it is, and how large a change it needs.</p>
+<p>We study the question where it can be answered exactly: the linear quadratic regulator for continuous-time linear systems, learned by integral reinforcement learning. The learned value function depends linearly on the logged rewards, so each reward change maps to a known change in the controller.</p>
+<figure class="project-figure"><img loading="lazy" src="../../assets/projects/rewardpoisoning/images/threat-model.webp" alt="Block diagram: a protected control loop, and a separate logging and learning path where an adversary edits the rewards" data-project-lightbox><figcaption>Threat model. The control loop is untouched; the adversary edits only the rewards on the logging and learning path.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Results</h2>
+<div class="project-grid-2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))">
+<article class="project-card"><span class="project-card-kicker">How much damage</span><p>The worst-case change in cost has a closed form, found by solving one Lyapunov equation. It can grow without bound as the closed-loop stability margin shrinks, so lightly damped systems are the most exposed.</p></article>
+<article class="project-card"><span class="project-card-kicker">How visible</span><p>The smallest reward change that reaches the adversary&rsquo;s target leaves the training residual exactly unchanged. No detector based on that residual alone can see it.</p></article>
+<article class="project-card"><span class="project-card-kicker">How large a change</span><p>The minimum size of the reward change has an exact formula, set by how well the learner&rsquo;s own data excite the system. Richer data make the attack more expensive.</p></article>
+<article class="project-card"><span class="project-card-kicker">What it breaks</span><p>The attack can enlarge the region certified as safe while the loop stays stable. The certificate then covers states it should not.</p></article>
+</div>
+<div class="project-media-grid" style="grid-template-columns:minmax(0,1fr)">
+<figure class="project-figure"><video autoplay muted loop playsinline preload="metadata" width="1600" height="660" poster="../../assets/projects/rewardpoisoning/images/stability-margin.webp" aria-label="Three plots: closed-loop poles, response energy, and vulnerability index against stability margin"><source src="../../assets/projects/rewardpoisoning/media/stability-margin.mp4" type="video/mp4"></video><figcaption class="vcap"><span>As the stability margin shrinks, the response decays more slowly and the vulnerability index grows.</span><button class="chip" type="button">Pause</button></figcaption></figure>
+<figure class="project-figure"><video autoplay muted loop playsinline preload="metadata" width="1600" height="702" poster="../../assets/projects/rewardpoisoning/images/safety-certificate.webp" aria-label="Three panels: the certified safe set before and after the attack, the closed-loop poles, and two monitors that stay silent"><source src="../../assets/projects/rewardpoisoning/media/safety-certificate.mp4" type="video/mp4"></video><figcaption class="vcap"><span>After the attack the certified set (dashed red) extends past the state limit, while the poles stay stable and the standard monitors stay silent.</span><button class="chip" type="button">Pause</button></figcaption></figure>
+</div>
+<div class="project-callout"><strong>What this suggests for defense:</strong> treat reward computation as security-critical, and validate on reward data from an independent channel. A held-out set that the adversary has not altered does expose the attack.</div>
+</section>
+<section class="project-section" id="example"><h2>Example: mass-spring-damper under repeated shocks</h2>
+<p>A lightly damped mass-spring-damper learns its controller from 400 data segments with altered rewards, then meets five velocity shocks. The original controller stays within the position limit every time. The poisoned one crosses it on every shock, although it is still stable.</p>
+<div class="project-stat-grid"><div class="project-stat-card"><span class="project-stat-value">0.429</span><span class="project-stat-label">Peak position, original controller (limit 0.440)</span></div><div class="project-stat-card"><span class="project-stat-value">0.459</span><span class="project-stat-label">Peak position, poisoned controller</span></div><div class="project-stat-card"><span class="project-stat-value">0.683 to 0.612</span><span class="project-stat-label">Stability margin before and after: still stable</span></div><div class="project-stat-card"><span class="project-stat-value">Up to 19%</span><span class="project-stat-label">Higher true cost for states certified as safe</span></div></div>
+<figure class="project-figure"><video autoplay muted loop playsinline preload="metadata" width="1600" height="728" poster="../../assets/projects/rewardpoisoning/images/ground-shocks.webp" aria-label="Plots of position under five shocks, accumulated limit violation, and the safe sets in the phase plane"><source src="../../assets/projects/rewardpoisoning/media/ground-shocks.mp4" type="video/mp4"></video><figcaption class="vcap"><span>Position under five shocks (a), accumulated violation of the limit (b), and the certified sets before and after the attack (c).</span><button class="chip" type="button">Pause</button></figcaption></figure>
+<p style="margin-top:16px"><strong>Scope.</strong> The analysis assumes an adversary who knows the learner&rsquo;s data matrix and the system and cost parameters, so the results bound what a less informed adversary could do. The worst-case result holds for small changes to the cost.</p>
+</section>
+<section class="project-section" id="publications"><h2>Publication</h2>
+<ul class="project-publication-list"><li class="project-publication"><span class="project-badge">IEEE CDC 2026</span>
+<h3>Stealthy Reward Poisoning in Continuous-Time LTI Systems: Exploiting Algebraic Riccati Structure in Integral RL</h3>
+<p class="project-publication-authors">Vignesh Narayanan and Avimanyu Sahoo</p>
+<div class="project-publication-links"><button class="project-chip-link" type="button" data-cite="Stealthy reward poisoning">Cite</button></div></li></ul>
+<p>Part of the project <a href="../../project.html?id=vulnerability">Vulnerability Characterization of Learning-Based Controllers in Networked Cyber-Physical Systems</a>, supported by the U.S. National Science Foundation under grants 2337998 and 2337999.</p>
+</section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script>
+document.querySelectorAll('.project-figure video').forEach(v=>{const b=v.parentNode.querySelector('button'),t=()=>b.textContent=v.paused?'Play':'Pause',go=()=>v.paused?v.play():v.pause();
+ v.onplay=v.onpause=t;b.onclick=v.onclick=go;if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause()}t()});
+</script>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

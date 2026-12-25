@@ -8,7 +8,7 @@ window.PROJECTS = [
   { id:'vulnerability', sim:'poison', title:'Vulnerability Characterization of Learning-Based Controllers in Networked Cyber-Physical Systems', sponsor:'NSF', logos:['NSF'],
     short:'How manipulated rewards mislead learning-based controllers, and how to detect it.',
     text:['The primary goals of the collaborative project are to develop a) a real-time reward manipulation scheme for learning-based controllers, b) multi-level attack schemes on reward signals in a distributed control architecture for CPS, and c) data-enabled strategies for their detection.'],
-    team:['Vignesh Narayanan, UofSC (PI)'], pubs:['Stealthy reward poisoning'], links:[['NSF award 2337998','https://www.nsf.gov/awardsearch/showAward?AWD_ID=2337998']] },
+    team:['Vignesh Narayanan, UofSC (PI)'], pubs:['Stealthy reward poisoning'], links:[['Stealthy reward poisoning: detailed page','projects/rewardpoisoning/index.html'],['NSF award 2337998','https://www.nsf.gov/awardsearch/showAward?AWD_ID=2337998']] },
   { id:'vistas', sim:'formation', title:'Collaborative Autonomy in Uncertain Environments: Exploring Vistas Beyond Consensus', sponsor:'NEEC, NSWC Panama City, DoD', logos:['NSWC-Panamacity','NEEC'],
     short:'Sparse communication, scalable learning and resource-conscious control for mixed teams of agents.',
     text:['The overall objective of this project is to design efficient aperiodic communication protocols, privacy-preserving and scalable learning algorithms for inference and filtering, and resource-conscious control strategies for networked autonomous, heterogeneous agents in a distributed setting.'],
