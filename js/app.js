@@ -6,14 +6,14 @@ const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('a
 /* project detail page */
 if($('project')){const p=PROJECTS.find(x=>x.id===new URLSearchParams(location.search).get('id'))||PROJECTS[0];document.title=p.title+' | AIDynSys';
  const rel=p.pubs.map(k=>P.find(q=>q.t.startsWith(k))).filter(Boolean);
- $('project').innerHTML=`<p><a href="projects.html">All projects</a></p><h1 style="font-size:clamp(1.8rem,3.4vw,2.7rem)">${E(p.title)}</h1><p class="sub">Sponsor: ${E(p.sponsor)}</p><div class="sim" id="sim"></div><div class="two" style="margin-top:48px"><div><h2>Team</h2><ul>${p.team.map(t=>`<li>${E(t)}</li>`).join('')}</ul>${p.links.map(l=>`<p><a href="${E(l[1])}">${E(l[0])}</a></p>`).join('')}<div class="logos">${p.logos.map(l=>`<img src="img/logos/${l}.webp" alt="${l} logo">`).join('')}</div></div><div><h2>Overview</h2>${p.text.map(t=>`<p>${E(t)}</p>`).join('')}${p.points?`<ul>${p.points.map(t=>`<li>${E(t)}</li>`).join('')}</ul>`:''}<h2 style="margin-top:40px">Selected publications</h2><ul class="list">${rel.map(item).join('')}${(p.more||[]).map(t=>`<li>${E(t)}</li>`).join('')}</ul></div></div>`;
+ $('project').innerHTML=`<p><a href="research.html">All projects</a></p><h1 style="font-size:clamp(1.8rem,3.4vw,2.7rem)">${E(p.title)}</h1><p class="sub">Sponsor: ${E(p.sponsor)}</p><div class="sim" id="sim"></div><div class="two" style="margin-top:48px"><div><h2>Team</h2><ul>${p.team.map(t=>`<li>${E(t)}</li>`).join('')}</ul>${p.links.map(l=>`<p><a href="${E(l[1])}">${E(l[0])}</a></p>`).join('')}<div class="logos">${p.logos.map(l=>`<img src="img/logos/${l}.webp" alt="${l} logo">`).join('')}</div></div><div><h2>Overview</h2>${p.text.map(t=>`<p>${E(t)}</p>`).join('')}${p.points?`<ul>${p.points.map(t=>`<li>${E(t)}</li>`).join('')}</ul>`:''}<h2 style="margin-top:40px">Selected publications</h2><ul class="list">${rel.map(item).join('')}${(p.more||[]).map(t=>`<li>${E(t)}</li>`).join('')}</ul></div></div>`;
  SIMS.mount($('sim'),p.sim);return}
 const day=n=>`<li><time class="meta" datetime="${n.d}">${new Date(n.d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</time><span>${n.h}</span></li>`;
 /* home page: change the ids to feature other projects */
-if($('featured'))$('featured').innerHTML=['competition','vulnerability','cps'].map(id=>PROJECTS.find(p=>p.id===id)).map(p=>`<a href="project.html?id=${p.id}"><h3>${E(p.title)}</h3><p>${E(p.short)}</p><span class="meta">${E(p.sponsor)}</span></a>`).join('');
+if($('funded'))$('funded').innerHTML=PROJECTS.map(p=>`<li><a href="project.html?id=${p.id}">${E(p.title)}</a><span class="meta">${E(p.sponsor)}</span></li>`).join('');
 if($('latest'))$('latest').innerHTML=NEWS.slice(0,4).map(day).join('');
 /* research */
-if($('areas'))$('areas').innerHTML=AREAS.map(a=>`<div><h2>${E(a[0])}</h2><p>${E(a[1])}</p><a href="publications.html?area=${encodeURIComponent(a[0])}">${P.filter(p=>p.r.includes(a[0])).length} publications</a></div>`).join('');
+if($('areas'))$('areas').innerHTML=AREAS.map(a=>`<div><h3>${E(a[0])}</h3><p>${E(a[1])}</p><a href="publications.html?area=${encodeURIComponent(a[0])}">${P.filter(p=>p.r.includes(a[0])).length} publications</a></div>`).join('');
 /* projects */
 if($('proj')){$('proj').innerHTML=PROJECTS.map(p=>`<a href="project.html?id=${p.id}"><canvas aria-hidden="true"></canvas><div><h3>${E(p.title)}</h3><span class="meta">${E(p.sponsor)}</span><p>${E(p.short)}</p></div></a>`).join('');[...$('proj').children].forEach((a,i)=>SIMS.run(a.querySelector('canvas'),PROJECTS[i].sim,true))}
 /* publications */
