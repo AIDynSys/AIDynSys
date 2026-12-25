@@ -34,19 +34,18 @@ window.AREAS = [
 ];
 window.PEOPLE = [
   ['Bharath Muppasani','Bharath','Ph.D., Computer Science','Planning, opinion networks, multi-agent systems','https://bharathmuppasani.github.io/'],
-  ['Erik Connerty','Erik_Connerty','Ph.D., Computer Science','Quantum reservoir networks','https://econnerty.github.io'],
   ['Protik Nag','Protik_Nag','Ph.D., Computer Science','Continual learning, adaptation','https://www.linkedin.com/in/protik-nag-626646147/'],
-  ['Ritirupa Dey','Ritirupa_Dey','Ph.D., Computer Science','Robotics, embodied AI','https://www.linkedin.com/in/ritirupa-dey-7524b9209/'],
-  ['Risha Patel','Risha_Patel','B.S., Computer Science','Control of mobile ground robots',''],
-  ['Sebastian Gaviria','Sebastian_Gaviria','B.S., Computer Science','Control of quadrotors','https://www.linkedin.com/in/sgavir8738/'],
-  ['Allan Paiz','Allan_Paiz','B.S., Computer Science','Control of mobile ground robots','https://allanpaiz.com']
+  ['Ritirupa Dey','Ritirupa_Dey','Ph.D., Computer Science','Robotics, embodied AI','https://www.linkedin.com/in/ritirupa-dey-7524b9209/']
 ];
 window.PAST = [
+  ['Erik Connerty','Ph.D. and B.S. Computer Science','Quantum reservoir networks (Ph.D.); multi-agent modeling and support for ICS (B.S., Fall 2022, Spring 2023)','','https://econnerty.github.io'],
+  ['Risha Patel','B.S. Computer Science','Control of mobile ground robots',''],
+  ['Sebastian Gaviria','B.S. Computer Science','Control of quadrotors','','https://www.linkedin.com/in/sgavir8738/'],
+  ['Allan Paiz','B.S. Computer Science','Control of mobile ground robots','','https://allanpaiz.com'],
   ['Ayush Parambath','B.S. Computer Science','Robotics, vision','Fall 2024 to Spring 2025'],
   ['Rae Jones','B.S. Computer Science','Multi-agent modeling','Fall 2023 to Spring 2025'],
   ['Gavin Hewitt','B.S. Computer Science','Multi-agent modeling and support for ICS','Fall 2023'],
   ['Sai Teja Palladi','M.S. Computer Science','Multi-agent modeling and support for ICS, jointly advised by Prof. Biplav Srivastava','2022 to 2023'],
-  ['Erik Connerty','B.S. Computer Science','Multi-agent modeling and support for ICS','Fall 2022, Spring 2023'],
   ['Austin Cappuccio','B.S. Computer Science','Software development for ICS','Fall 2022, Spring 2023'],
   ['Peyton Tucker','B.S. Computer Science','Ontology and knowledge graph for ICS','Summer 2021']
 ];
