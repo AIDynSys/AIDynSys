@@ -23,10 +23,13 @@ button,select,input{font:inherit;color:inherit}.ic,.btn,.chip{border:1px solid v
 .name .n3{display:flex;align-items:center;gap:18px;font-size:clamp(.95rem,1.7vw,1.15rem);font-weight:500;letter-spacing:.2em;margin-top:10px}.n3::before,.n3::after{content:"";flex:1;height:2px;background:#d3244f}.hero p{font-size:1.25rem;margin:0 auto;max-width:56ch;text-wrap:balance}
 /* concept figure between the two directions of the group's research */
 .idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);column-gap:44px;align-items:center;padding-top:clamp(36px,6vh,64px);padding-bottom:clamp(56px,9vh,96px)}
-.idea>div{display:contents;--k:#c3c9d1}.idea>.a{--k:#d3244f}.idea>.a>*{grid-column:1;text-align:right}.idea>.b>*{grid-column:3}.idea h2{grid-row:1}.idea ul,.idea svg{grid-row:2}.idea p{grid-row:3}.idea svg{grid-column:2}
-.idea h2{font-size:1.3rem;letter-spacing:0;margin:0 0 10px}.idea p{margin:14px 0 0;color:var(--mute);font-size:.97rem;align-self:start}
+.idea>div{display:contents;--k:#c3c9d1}.idea>.a{--k:#d3244f}.idea>.a>*{grid-column:1;text-align:right}.idea>.b>*{grid-column:3}.idea h2{grid-row:1}.idea ul,.idea svg{grid-row:2}.idea svg{grid-column:2}
+.idea h2{font-size:1.2rem;letter-spacing:0;margin:0 0 10px}
 /* branches: a spine beside each list, a tick to every topic, and a line to the box */
 .idea ul{list-style:none;margin:0;padding:0 0 0 26px;position:relative}.idea>.a>ul{padding:0 26px 0 0}.idea li{position:relative;line-height:24px;padding:8px 0}
+.idea li{text-wrap:balance}
+.idea h2{align-self:start}
+.idea .apps{grid-row:3;margin:28px 0 0;border:1px solid #d3244f;border-radius:9px;padding:12px 16px;font-size:.95rem;line-height:1.55;color:var(--mute);text-wrap:pretty}.apps b{color:var(--ink)}.apps a{color:var(--ink);text-decoration:none}.apps a:hover{color:var(--acc);text-decoration:underline}
 .idea li a{color:var(--ink);text-decoration:none}.idea li a:hover{color:var(--acc);text-decoration:underline}
 .idea ul::before,.idea ul::after,.idea li::before{content:"";position:absolute;background:var(--k)}.idea ul::before{top:19px;bottom:19px;left:0;width:2px}.idea>.a>ul::before{left:auto;right:0}
 .idea li::before{top:19px;left:-26px;width:16px;height:2px}.idea>.a li::before{left:auto;right:-26px}.idea ul::after{top:calc(50% - 1px);height:2px;width:44px;right:100%}.idea>.a>ul::after{right:auto;left:100%}
