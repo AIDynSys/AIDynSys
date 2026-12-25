@@ -1,6 +1,7 @@
 // One line per update, newest first. d date, k kind (Paper, Award, Funding, People, Event, News), h text (HTML allowed)
 window.NEWS = [
-  {"d": "2026-07-15", "k": "Paper", "h": "Two papers accepted for publication and presentation in the 2026 IEEE Conference on Decision and Control (CDC). Paper 1: “Online Bayesian Pseudospectral Approach for Nonlinear System Identification with Adaptive Sampling” (with Avimanyu Sahoo and Bosen Lian). Paper 2: “Stealthy Reward Poisoning in Continuous-Time LTI Systems: Exploiting Algebraic Riccati Structure in Integral IRL” (with Avimanyu Sahoo)."},
+  {"d": "2026-11-20", "k": "Event", "h": "We organized a minisymposium, <a href=\"https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89782\">Systems-Theoretic Approaches to Learning 5.0: Dynamics, Stability, and Control of Generative Models</a> (MS181), at the SIAM Conference on Mathematics of Data Science (MDS26) in Salt Lake City, Utah."},
+  {"d": "2026-07-15", "k": "Paper", "h": "Paper accepted for publication and presentation in the 2026 IEEE Conference on Decision and Control (CDC): “Stealthy Reward Poisoning in Continuous-Time LTI Systems: Exploiting Algebraic Riccati Structure in Integral IRL” (with Avimanyu Sahoo)."},
   {"d": "2026-06-15", "k": "Paper", "h": "Bharath Muppasani, Risha Patel, Biplav Srivastava, and Vignesh Narayanan, “HI-MAPF – Towards Resource-Efficient Multi-Agent Deployment,” accepted for publication and presentation in <em>IROS 2026</em>."},
   {"d": "2026-03-20", "k": "Paper", "h": "Two papers accepted for publication and presentation in the IEEE WCCI 2026. Paper 1: “Safe Adaptive Output Tracking Controller for Robotic Manipulators” and “Resource Constrained Safe Reinforcement Learning for Lane Following of Wheeled Mobile Robots.”"},
   {"d": "2026-03-09", "k": "Event", "h": "Tutorial program at ICAPS 2026 - Bharath Muppasani, Nitin Gupta, Biplav Srivastava, and Vignesh Narayanan, “Planning Ontology: A Tutorial on Knowledge Representation and Explainable Planning.”"},
@@ -61,7 +62,7 @@ window.NEWS = [
   {"d": "2022-05-15", "k": "People", "h": "Summer internship - Peyton joined our team!"},
   {"d": "2022-05-01", "k": "People", "h": "Teja joined our team!"},
   {"d": "2022-05-01", "k": "Funding", "h": "New project funded - Information Competition Simulator (Sponsor: UMD, ARLIS, DoD, PI: Dr. Michael Huhns and Co-PI: Vignesh Narayanan)"},
-  {"d": "2022-12-15", "k": "Event", "h": "Special session accepted! WCCI 2022 Data-Efficient Multi-Agent Reinforcement Learning for Control, Automation, and Population Systems Optimization"},
+  {"d": "2021-12-15", "k": "Event", "h": "Special session accepted! WCCI 2022 Data-Efficient Multi-Agent Reinforcement Learning for Control, Automation, and Population Systems Optimization"},
   {"d": "2021-10-15", "k": "Event", "h": "New course on Optimization will be offered this Spring - CSCE 590"},
   {"d": "2021-07-27", "k": "Event", "h": "New course will be offered this fall - CSCE 790: Neural Networks and Their Applications to Intelligent Systems"}
 ];
