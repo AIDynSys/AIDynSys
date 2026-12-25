@@ -1,8 +1,7 @@
 (function(){
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const P=PUBS.map((p,i)=>({...p,i})).sort((a,b)=>(b.y||0)-(a.y||0)||a.i-b.i);
-const item=p=>`<li><span class="pt">${E(p.t)}</span><small>${E(p.a)}</small><small>${E(p.v||'Preprint')}</small>${p.w?`<span class="aw">${E(p.w)} </span>`:''}${p.l.map(l=>`<a class="lk" href="${E(l[1])}">${E(l[0])}</a>`).join('')}<button class="lk" data-c="${p.i}">Copy citation</button></li>`;
-document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const p=PUBS[b.dataset.c];const done=t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy citation',1500)};navigator.clipboard?navigator.clipboard.writeText(`${p.a}, "${p.t}," ${p.v}.`).then(()=>done('Copied'),()=>done('Copy failed')):done('Copy failed')});
+const item=p=>`<li><span class="pt">${E(p.t)}</span><small>${E(p.a)}</small><small>${E(p.v||'Preprint')}</small>${p.w?`<span class="aw">${E(p.w)} </span>`:''}${p.l.map(l=>`<a class="lk" href="${E(l[1])}">${E(l[0])}</a>`).join('')}<button class="lk" data-c="${p.i}">Cite</button></li>`;
 const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 /* project detail page */
 if($('project')){const p=PROJECTS.find(x=>x.id===new URLSearchParams(location.search).get('id'))||PROJECTS[0];document.title=p.title+' | AIDynSys';
