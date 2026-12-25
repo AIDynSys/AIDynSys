@@ -10,7 +10,7 @@ function read(p){
  if(m=v.match(/\s*\(((?:accepted)[^)]*)\)\s*$/i)){r.note=m[1];v=v.slice(0,m.index)}
  if(/,\s*in press/.test(v))r.note='In press';
  if(m=v.match(/vol\.\s*(\d+)(?:\((\d+)\))?/)||v.match(/,\s*(?:vol\.\s*)?(\d+)\((\d+)\):/)){r.vol=m[1];r.no=m[2]}
- if(m=v.match(/pp\.\s*(\d+)(?:\s*[-–]\s*(\d+))?/)||v.match(/\(\d+\):\s*(\d+)/)){r.from=m[1];r.to=m[2]}
+ if(m=v.match(/pp\.\s*(e?\d+)(?:\s*[-–]\s*(\d+))?/)||v.match(/\(\d+\):\s*(\d+)/)){r.from=m[1];r.to=m[2]}
  if(m=v.match(/Editors:\s*(.*?),\s*((?:Springer|CRC)[^,]*)/)){r.editors=m[1].split(/,\s*(?:and\s+)?|\s+and\s+/).filter(Boolean);r.publisher=m[2]}
  m=v.match(CUT);let where=(m?v.slice(0,m.index):v).trim();if(/^\d{4}$/.test(where))where='';
  if(p.k==='Journal'&&(m=where.match(/^(.*),\s*(Elsevier|Springer|The Royal Society of Chemistry)$/))){where=m[1];r.publisher=m[2]}

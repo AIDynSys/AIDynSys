@@ -17,7 +17,7 @@ window.PROJECTS = [
     short:'Modeling, learning and controlling networked systems with people in the loop.',
     text:['The primary objective of this research is to advance methodologies for modeling, learning, and controlling networked cyber-physical systems (CPS). In particular, the project emphasizes integrating human users or operators into the feedback loop of CPS by leveraging both data-driven and knowledge-based approaches. The research is organized around three key thrust areas:'],
     points:['modeling the dynamics of human-robot collaboration;','addressing scalability and data-related challenges in human-in-the-loop CPS using learning-based methods; and','designing robust adaptation and control strategies to safely and effectively guide these collaborative systems toward desired outcomes.'],
-    team:['Vignesh Narayanan, UofSC','Sarangapani Jagannathan, MST-Rolla'], pubs:['An iterative reservoir computing','Towards effective planning strategies'],
+    team:['Vignesh Narayanan, UofSC','Sarangapani Jagannathan, MST-Rolla'], pubs:['Iterative reservoir computing','Towards effective planning strategies'],
     more:['Ganie, I. and Jagannathan, S., 2025. Online learning-driven human intent estimation and control for human-robot interaction. Proceedings of the American Control Conference. IEEE.'], links:[] },
   { id:'eager', sim:'guard', title:'EAGER: Knowledge-guided Neurosymbolic AI with Guardrails for Safe Virtual Health Assistants', sponsor:'NSF', logos:['NSF'],
     short:'Virtual health assistants that follow clinical guidelines and explain themselves.',
