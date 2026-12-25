@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications | AIDynSys</title>
+<meta name="description" content="Publications of the AIDynSys group, searchable by year, type and research area.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Publications | AIDynSys">
+<meta property="og:description" content="Publications of the AIDynSys group, searchable by year, type and research area.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="index.html"><img src="img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="publications.html" aria-current="page">Publications</a><a href="people.html">People</a><a href="news.html">News</a><a href="resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main>
+<section class="s" id="publications"><div class="wrap"><h1>Publications</h1><p class="sub">Select a year in the chart to filter. <a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a></p><div class="years" id="years" role="group" aria-label="Publications per year"></div>
+<div class="row filt"><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"><select id="kind" aria-label="Type"></select><select id="parea" aria-label="Research area"></select><button class="chip" id="clear" hidden>Clear filters</button></div><p class="meta" id="count" aria-live="polite"></p><ul class="list" id="pubs"></ul><button class="btn more" id="pmore"></button></div></section>
+</main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<script src="data/site.js"></script>
+<script src="data/publications.js"></script>
+<script src="js/app.js"></script>
+<script src="js/background.js"></script>
+</body>
+</html>
