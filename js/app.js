@@ -15,7 +15,7 @@ if($('latest'))$('latest').innerHTML=NEWS.slice(0,4).map(day).join('');
 /* research */
 if($('areas'))$('areas').innerHTML=AREAS.map(a=>`<div><h3>${E(a[0])}</h3><p>${E(a[1])}</p><a href="publications.html?area=${encodeURIComponent(a[0])}">${P.filter(p=>p.r.includes(a[0])).length} publications</a></div>`).join('');
 /* projects */
-if($('proj')){$('proj').innerHTML=PROJECTS.map(p=>`<a href="project.html?id=${p.id}"><canvas aria-hidden="true"></canvas><div><h3>${E(p.title)}</h3><span class="meta">${E(p.sponsor)}</span><p>${E(p.short)}</p></div></a>`).join('');[...$('proj').children].forEach((a,i)=>SIMS.run(a.querySelector('canvas'),PROJECTS[i].sim,true))}
+if($('proj')){$('proj').innerHTML=PROJECTS.map(p=>`<a href="project.html?id=${p.id}">${FIGS(p.id)}<div><h3>${E(p.title)}</h3><span class="meta">${E(p.sponsor)}</span><p>${E(p.short)}</p></div></a>`).join('')}
 /* publications */
 if($('pubs')){const ask=new URLSearchParams(location.search),want=ask.get('area');let F={q:ask.get('q')||'',k:'',r:AREAS.some(a=>a[0]===want)?want:'',y:0},all=false;const kinds=[...new Set(P.map(p=>p.k))],ys=P.map(p=>p.y).filter(Boolean),y0=Math.min(...ys),y1=Math.max(...ys);
 $('kind').innerHTML='<option value="">All types</option>'+kinds.map(k=>`<option>${k}</option>`).join('');$('parea').innerHTML='<option value="">All areas</option>'+AREAS.map(a=>`<option>${E(a[0])}</option>`).join('');
