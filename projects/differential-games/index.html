@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game-Theoretic Learning for Control | AIDynSys</title>
+<meta name="description" content="Several controllers cooperate to run one large system well while acting on new measurements only when they need to.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Game-Theoretic Learning for Control | AIDynSys">
+<meta property="og:description" content="Several controllers cooperate to run one large system well while acting on new measurements only when they need to.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Differential Games</span><span class="project-tag">Approximate Dynamic Programming</span><span class="project-tag">Event-Triggered Control</span></div>
+<h1 class="project-title">Game-Theoretic Learning for Control</h1>
+<p class="project-subtitle">Several controllers cooperate to run one large system well while acting on new measurements only when they need to.</p>
+<p class="project-authors">Avimanyu Sahoo, Vignesh Narayanan, Sarangapani Jagannathan, Koshy George</p>
+<div class="project-badge-list"><span class="project-badge">Neural Networks 2020</span><span class="project-badge">IEEE TNNLS 2019</span><span class="project-badge">IEEE CDC 2018</span><span class="project-badge">IEEE SSCI 2018</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1016/j.neunet.2019.12.031" target="_blank" rel="noopener">Paper</a><a class="project-link-button" href="https://pubmed.ncbi.nlm.nih.gov/31986447/" target="_blank" rel="noopener">PubMed</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>A large system is often driven by several controllers, or players. Updating all of them continuously uses computing resources even when nothing important has changed.</p>
+<p>We pose performance and resource use as one problem. The players choose their control policies to cooperatively optimize the whole system, and also choose when to sample, so that feedback is used less often. Together these requirements form a multi-player differential game.</p>
+<p>This builds on three earlier papers. Two treat the controllers of an interconnected system as players in a nonzero-sum game, with continuous or event-based feedback. The third designs event-triggered control for a general system with several players.</p>
+<figure class="project-figure plain"><img src="../../img/works/Game.svg" alt="Block diagram: each player has a trigger mechanism, a critic neural network and a control policy acting on one nonlinear system" data-project-lightbox><figcaption>Each player has its own trigger mechanism, critic network and control policy, and all of them act on the same nonlinear system.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Approach and results</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">One game, two goals</span><p>System performance and the frequency of feedback are optimized in a single design.</p></article>
+<article class="project-card"><span class="project-card-kicker">Learning online</span><p>Neural networks learn the optimal value function online, from measurements that arrive only at events.</p></article>
+<article class="project-card"><span class="project-card-kicker">Control and sampling together</span><p>The learned value function gives both the control policies and the rules for when to sample.</p></article>
+<article class="project-card"><span class="project-card-kicker">Stability</span><p>The analysis shows practical stability of the closed loop, and that sampling events cannot pile up infinitely fast.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Differential-game for resource aware approximate optimal control of large-scale nonlinear systems with multiple players</h3>
+<p class="project-publication-authors">Avimanyu Sahoo and Vignesh Narayanan</p><p>Neural Networks, Elsevier, vol. 124, pp. 95-108, 2020</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1016/j.neunet.2019.12.031" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Differential-game for resource">Cite</button></div></li>
+<li class="project-publication"><h3>Approximate optimal distributed control of nonlinear interconnected systems using event-triggered nonzero-sum games</h3>
+<p class="project-publication-authors">Vignesh Narayanan, Avimanyu Sahoo, Sarangapani Jagannathan, and Koshy George</p><p>IEEE Transactions on Neural Networks and Learning Systems, vol. 30(5), pp. 1512-1522, 2019</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tnnls.2018.2869896" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Approximate optimal distributed control of nonlinear interconnected systems using event-triggered">Cite</button></div></li>
+<li class="project-publication"><h3>Approximate optimal distributed control of nonlinear interconnected systems using nonzero-sum games</h3>
+<p class="project-publication-authors">Vignesh Narayanan, Avimanyu Sahoo, and Sarangapani Jagannathan</p><p>2018 IEEE Conference on Decision and Control (CDC), Miami Beach, FL, USA, pp. 2872-2877, 2018</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/cdc.2018.8618927" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Approximate optimal distributed control of nonlinear interconnected systems using nonzero">Cite</button></div></li>
+<li class="project-publication"><h3>Event-triggered control of N-player nonlinear systems using nonzero-sum games</h3>
+<p class="project-publication-authors">Avimanyu Sahoo, Vignesh Narayanan, and Sarangapani Jagannathan</p><p>2018 IEEE Symposium Series on Computational Intelligence (SSCI), Bangalore, India, pp. 1447-1452, 2018</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/ssci.2018.8628851" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Event-triggered control of N-player">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

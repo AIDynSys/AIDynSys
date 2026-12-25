@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservoir Networks for Time Series | AIDynSys</title>
+<meta name="description" content="Deciding how large a reservoir computing network needs to be, and using such networks to fill in missing data.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reservoir Networks for Time Series | AIDynSys">
+<meta property="og:description" content="Deciding how large a reservoir computing network needs to be, and using such networks to fill in missing data.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Reservoir Computing</span><span class="project-tag">Realization Theory</span><span class="project-tag">Irregular Time Series</span></div>
+<h1 class="project-title">Reservoir Networks for Time Series</h1>
+<p class="project-subtitle">Deciding how large a reservoir computing network needs to be, and using such networks to fill in missing data.</p>
+<p class="project-authors">Wei Miao, Vignesh Narayanan, Jr-Shin Li, Yuan-Hung Kuan</p>
+<div class="project-badge-list"><span class="project-badge">IEEE TNNLS 2023</span><span class="project-badge">IEEE TNNLS 2025</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1109/tnnls.2021.3136495" target="_blank" rel="noopener">Design paper</a><a class="project-link-button" href="https://arxiv.org/abs/2112.06891" target="_blank" rel="noopener">arXiv</a><a class="project-link-button" href="https://doi.org/10.1109/tnnls.2025.3547965" target="_blank" rel="noopener">Irregular time series paper</a><a class="project-link-button" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12331424/" target="_blank" rel="noopener">Free copy on PubMed Central</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>A reservoir computing network has a large hidden layer whose connections are random and fixed, so only its output layer is trained. That makes training cheap, but the size and other settings are usually picked by trial and error.</p>
+<p>In the first paper, we treat the network as a dynamical system and use realization theory to find a smaller network that keeps the training accuracy. Controllability and observability, two standard ideas from control theory, tell us when it cannot be made any smaller.</p>
+<p>The second paper uses reservoir networks on time series with missing samples, which are common in clinical and scientific data. The network fills the gaps in repeated rounds, each starting from the output of the round before.</p>
+<figure class="project-figure plain"><img src="../../assets/projects/reservoir-design/images/figure.webp" width="1220" height="786" alt="A reservoir network with input nodes, a recurrent reservoir and output nodes" data-project-lightbox><figcaption>A reservoir computing network. The input and reservoir connections are fixed; only the output connections (dashed red) are trained.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Results</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">Design: pruning with a guarantee</span><p>An algorithm reduces the size of a linear network without losing training accuracy, and a necessary and sufficient condition tells when it can still be reduced.</p></article>
+<article class="project-card"><span class="project-card-kicker">Design: a chaotic system</span><p>For forecasting the R&ouml;ssler system 30 steps ahead, a linear network of 500 nodes was reduced to 31 with a similar error.</p></article>
+<article class="project-card"><span class="project-card-kicker">Missing data: when it works</span><p>Conditions on the reservoir settings guarantee that the repeated rounds converge.</p></article>
+<article class="project-card"><span class="project-card-kicker">Missing data: tests</span><p>The method recovered missing samples from two chaotic systems, R&ouml;ssler and Kuramoto-Sivashinsky, and filled gaps in intensive care data before classification.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Interpretable design of reservoir computing networks using realization theory</h3>
+<p class="project-publication-authors">Wei Miao, Vignesh Narayanan, and Jr-Shin Li</p><p>IEEE Transactions on Neural Networks and Learning Systems, vol. 34(9), pp. 6379-6389, Sept. 2023</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tnnls.2021.3136495" target="_blank" rel="noopener">DOI</a><a class="project-chip-link" href="https://arxiv.org/pdf/2112.06891.pdf" target="_blank" rel="noopener">arxiv-pdf</a><button class="project-chip-link" type="button" data-cite="Interpretable design of reservoir">Cite</button></div></li>
+<li class="project-publication"><h3>Iterative reservoir computing networks for reconstructing irregular time series</h3>
+<p class="project-publication-authors">Yuan-Hung Kuan, Vignesh Narayanan, and Jr-Shin Li</p><p>IEEE Transactions on Neural Networks and Learning Systems, vol. 36(8), pp. 14189-14200, 2025</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tnnls.2025.3547965" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Iterative reservoir computing networks">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

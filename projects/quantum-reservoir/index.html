@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Reservoir Networks | AIDynSys</title>
+<meta name="description" content="Running a recurrent network on a present-day quantum computer to predict the hidden variables of a chaotic system.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quantum Reservoir Networks | AIDynSys">
+<meta property="og:description" content="Running a recurrent network on a present-day quantum computer to predict the hidden variables of a chaotic system.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Quantum Computing</span><span class="project-tag">Reservoir Computing</span><span class="project-tag">Chaotic Systems</span></div>
+<h1 class="project-title">Quantum Reservoir Networks</h1>
+<p class="project-subtitle">Running a recurrent network on a present-day quantum computer to predict the hidden variables of a chaotic system.</p>
+<p class="project-authors">Erik Connerty, Ethan Evans, Gerasimos Angelatos, Vignesh Narayanan</p>
+<div class="project-badge-list"><span class="project-badge">Communications Physics 2026</span><span class="project-badge">arXiv 2024</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1038/s42005-026-02652-1" target="_blank" rel="noopener">Paper (open access)</a><a class="project-link-button" href="https://arxiv.org/abs/2505.06799" target="_blank" rel="noopener">arXiv version</a><a class="project-link-button" href="https://arxiv.org/abs/2412.07910" target="_blank" rel="noopener">Echo-state network preprint</a><a class="project-link-button" href="https://github.com/econnerty/QESN-Code" target="_blank" rel="noopener">Code</a><a class="project-link-button" href="../../project.html?id=vistas">Funded project</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>Echo-state networks predict time series with a large, fixed reservoir and a small trained output layer. A quantum computer offers a different kind of reservoir: a few qubits can produce a large set of features. Noise and short coherence times make long computations difficult on present hardware.</p>
+<p>Our 2024 preprint introduced a quantum echo-state network whose circuit runs continuously, without stopping or starting over, and tested it in simulation. The 2026 paper develops this into a quantum reservoir network and runs it on an IBM quantum processor.</p>
+<p>The test case is the chaotic Lorenz system. The network receives only one of its three variables and predicts the other two.</p>
+<figure class="project-figure plain"><img src="../../assets/projects/quantum-reservoir/images/pipeline.webp" width="2137" height="824" alt="Lorenz input series, quantum circuit, measured output distribution, and predicted target series" data-project-lightbox><figcaption>From left to right: the x variable of the Lorenz system (a, b) enters the quantum circuit (c), the qubits are measured at every time step (d), and a linear fit turns the measurements into predictions of y and z (e). Figure from the <a href="https://arxiv.org/abs/2505.06799" target="_blank" rel="noopener">arXiv version</a>, CC BY 4.0.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Results</h2>
+<figure class="project-figure plain"><img src="../../assets/projects/quantum-reservoir/images/hardware.webp" width="2124" height="690" alt="Input signal, 64 measured signals from the quantum processor, and true against predicted y and z" data-project-lightbox><figcaption>Test results from the IBM Marrakesh processor with 12 qubits: the input (left), the measured signals (middle), and true and predicted values of y and z (right). Figure from the <a href="https://arxiv.org/abs/2505.06799" target="_blank" rel="noopener">arXiv version</a>, CC BY 4.0.</figcaption></figure><div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">A long run on real hardware</span><p>A series of 2,000 steps ran on 12 qubits, in a circuit with more than one million gates.</p></article>
+<article class="project-card"><span class="project-card-kicker">Memory that lasts</span><p>The circuit ran more than 100 times longer than the median coherence times of the processor.</p></article>
+<article class="project-card"><span class="project-card-kicker">How memory is kept</span><p>Some qubits are measured and reset at each step, while the others keep their state and carry the memory forward.</p></article>
+<article class="project-card"><span class="project-card-kicker">Tuning the network</span><p>Sparser connections and repeated encoding of the input adjust how nonlinear the network is and how much it remembers.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Predicting chaotic dynamics on NISQ hardware with quantum reservoir networks</h3>
+<p class="project-publication-authors">Erik Connerty, Ethan Evans, Gerasimos Angelatos, and Vignesh Narayanan</p><p>Communications Physics, vol. 9(1), pp. 268, 2026</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1038/s42005-026-02652-1" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Predicting chaotic dynamics on NISQ">Cite</button></div></li>
+<li class="project-publication"><h3>Predicting chaotic systems with quantum echo-state networks</h3>
+<p class="project-publication-authors">Erik Connerty, Ethan Evans, Gerasimos Angelatos, and Vignesh Narayanan</p><p>Preprint, 2024</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://arxiv.org/abs/2412.07910" target="_blank" rel="noopener">arXiv:2412.07910</a><button class="project-chip-link" type="button" data-cite="Predicting chaotic systems with quantum echo">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

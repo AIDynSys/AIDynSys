@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data-Driven Ensemble Control | AIDynSys</title>
+<meta name="description" content="Learning one shared input that steers a whole population of similar systems, using only population-level measurements.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Data-Driven Ensemble Control | AIDynSys">
+<meta property="og:description" content="Learning one shared input that steers a whole population of similar systems, using only population-level measurements.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Ensemble Control</span><span class="project-tag">Reinforcement Learning</span><span class="project-tag">Aggregated Measurements</span></div>
+<h1 class="project-title">Data-Driven Ensemble Control</h1>
+<p class="project-subtitle">Learning one shared input that steers a whole population of similar systems, using only population-level measurements.</p>
+<p class="project-authors">Yao-Chi Yu, Vignesh Narayanan, Jr-Shin Li, Shinung Ching</p>
+<div class="project-badge-list"><span class="project-badge">IEEE TNNLS 2024</span><span class="project-badge">ACC 2020</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1109/tnnls.2023.3264151" target="_blank" rel="noopener">Paper</a><a class="project-link-button" href="https://doi.org/10.23919/acc45564.2020.9147426" target="_blank" rel="noopener">Neuron control paper</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>Neurons, spins and robot swarms are populations of similar systems that differ slightly from one another. Often a single input must steer them all, a model of their behavior is not available, and measurements describe only the population as a whole.</p>
+<p>We use reinforcement learning to find that input from data. The learner sees summary quantities of the population, called ensemble moments, instead of the state of every member.</p>
+<figure class="project-figure plain"><img src="../../assets/projects/ensemble-control/images/figure.webp" width="588" height="528" alt="Voltage traces of a population of neurons, and snapshots of unlabeled measurements at several times" data-project-lightbox><figcaption>A population of neurons (a, b) and the snapshots available for control (c, d), in which individual members cannot be told apart.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Approach and results</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">Learning from moments</span><p>Optimal value functions and control policies are approximated in terms of the moments of the population.</p></article>
+<article class="project-card"><span class="project-card-kicker">Tests on many kinds of systems</span><p>Numerical experiments covered populations of linear, bilinear and nonlinear systems. The average reward was significantly better than with three existing methods.</p></article>
+<article class="project-card"><span class="project-card-kicker">Controlling neurons</span><p>The earlier paper applies reinforcement learning with population-level measurements to a finite group of neurons.</p></article>
+<article class="project-card"><span class="project-card-kicker">No need to track every neuron</span><p>Methods that need perfect data from each neuron must be retrained when the group grows. Population-level measurements were used to avoid that.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Moment-based reinforcement learning for ensemble control</h3>
+<p class="project-publication-authors">Yao-Chi Yu, Vignesh Narayanan, and Jr-Shin Li</p><p>IEEE Transactions on Neural Networks and Learning Systems, vol. 35(9), pp. 12653-12664, Sept. 2024</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tnnls.2023.3264151" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Moment-based reinforcement learning for ensemble">Cite</button></div></li>
+<li class="project-publication"><h3>Learning to control neurons using aggregated measurements</h3>
+<p class="project-publication-authors">Yao-Chi Yu, Vignesh Narayanan, Shinung Ching, and Jr-Shin Li</p><p>2020 American Control Conference (ACC), Denver, USA, pp. 4028-4033, 2020</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.23919/acc45564.2020.9147426" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Learning to control neurons using aggregated">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

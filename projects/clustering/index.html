@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nested Two-Stage Clustering for Dietary Patterns | AIDynSys</title>
+<meta name="description" content="Grouping daily records, such as what people eat and when, by both how activity is spread over time and the shape it follows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nested Two-Stage Clustering for Dietary Patterns | AIDynSys">
+<meta property="og:description" content="Grouping daily records, such as what people eat and when, by both how activity is spread over time and the shape it follows.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Time Series</span><span class="project-tag">Clustering</span><span class="project-tag">Health Data</span></div>
+<h1 class="project-title">Nested Two-Stage Clustering for Dietary Patterns</h1>
+<p class="project-subtitle">Grouping daily records, such as what people eat and when, by both how activity is spread over time and the shape it follows.</p>
+<p class="project-authors">Liang Wang, Vignesh Narayanan, Yao-Chi Yu, Yikyung Park, Jr-Shin Li</p>
+<div class="project-badge-list"><span class="project-badge">Knowledge and Information Systems 2021</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1007/s10115-021-01578-0" target="_blank" rel="noopener">Paper</a><a class="project-link-button" href="https://par.nsf.gov/servlets/purl/10300999" target="_blank" rel="noopener">Author manuscript</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>Many records describe activity spread over a fixed period: meals over a day, sales over a year, electricity use over a day. Two people may eat at slightly different hours yet follow the same pattern, and ordinary distance measures miss this.</p>
+<p>We developed a clustering method that looks at such data twice. The first stage groups records by how the activity is distributed over time, and the second splits each group by the shape the activity follows.</p>
+<figure class="project-figure plain"><img src="../../assets/projects/clustering/images/figure.webp" width="1220" height="786" alt="Three daily eating records shown as rings and as a line chart of energy ratio over 24 hours" data-project-lightbox><figcaption>Three daily eating records. Cases I and II follow the same pattern one hour apart, while Case III splits the same day into more meals.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Method and findings</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">Stage one: distribution</span><p>Optimal transport measures how much activity must be moved, and how far in time, to turn one record into another.</p></article>
+<article class="project-card"><span class="project-card-kicker">Stage two: shape</span><p>Dynamic time warping compares the shape of the records within each group, allowing for small shifts in time.</p></article>
+<article class="project-card"><span class="project-card-kicker">Tests on synthetic data</span><p>With known groups, the method was compared with agglomerative, K-shape and other distance-based clustering, and performed better.</p></article>
+<article class="project-card"><span class="project-card-kicker">Three real datasets</span><p>Applied to dietary records, online retail sales and smart meter energy use, it found distinct groups and subgroups in each.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publication</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>A nested two-stage clustering method for structured temporal sequence data</h3>
+<p class="project-publication-authors">Liang Wang, Vignesh Narayanan, Yao-Chi Yu, Yikyung Park, and Jr-Shin Li</p><p>Knowledge and Information Systems, vol. 63(7), pp. 1627-1662, 2021</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1007/s10115-021-01578-0" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="A nested two-stage clustering">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

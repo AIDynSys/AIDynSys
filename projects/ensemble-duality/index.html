@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duality of Ensemble Systems | AIDynSys</title>
+<meta name="description" content="Describing a very large population by its moments, so that it can be controlled with feedback.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Duality of Ensemble Systems | AIDynSys">
+<meta property="og:description" content="Describing a very large population by its moments, so that it can be controlled with feedback.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Ensemble Control</span><span class="project-tag">Method of Moments</span><span class="project-tag">Control Theory</span></div>
+<h1 class="project-title">Duality of Ensemble Systems</h1>
+<p class="project-subtitle">Describing a very large population by its moments, so that it can be controlled with feedback.</p>
+<p class="project-authors">Vignesh Narayanan, Wei Zhang, Jr-Shin Li</p>
+<div class="project-badge-list"><span class="project-badge">IEEE TAC 2024</span><span class="project-badge">arXiv 2020</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1109/tac.2024.3397159" target="_blank" rel="noopener">Paper</a><a class="project-link-button" href="https://arxiv.org/abs/2009.02646" target="_blank" rel="noopener">Companion paper on arXiv</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>In quantum technology, neuroscience and robotics, one input often has to steer a very large population of systems that differ slightly from one another. The state of each member usually cannot be measured, so most earlier methods worked without feedback.</p>
+<p>We describe the population by its ensemble moments, quantities that capture how it behaves as a whole and that population-level measurements can provide. The paper shows that the population and its moments are two views of the same control problem. The companion paper develops the moment-based approach and uses it to design feedback.</p>
+<figure class="project-figure plain"><img src="../../assets/projects/ensemble-duality/images/figure.svg" width="680" height="330" alt="A population of systems and its moments, linked one to one; a controller uses the moments as feedback and sends one shared input to the population" data-project-lightbox><figcaption>The population and its moments correspond one to one, and are either both controllable or both not. Feedback can therefore be designed with the moments.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Results</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">A one-to-one match</span><p>The moments determine the population and the population determines the moments, so no information about control is lost.</p></article>
+<article class="project-card"><span class="project-card-kicker">Same controllability</span><p>A population can be steered to a target exactly when its moment system can.</p></article>
+<article class="project-card"><span class="project-card-kicker">A simpler description</span><p>A continuum of separate spin systems becomes a chain of countably many connected ones, which can then be cut to a finite size with bounds on the error.</p></article>
+<article class="project-card"><span class="project-card-kicker">Feedback in simulation</span><p>In the companion paper, feedback based on 35 moments was simulated on a population of 300 Bloch (spin) systems.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Duality of ensemble systems through moment representations</h3>
+<p class="project-publication-authors">Vignesh Narayanan, Wei Zhang, and Jr-Shin Li</p><p>IEEE Transactions on Automatic Control, vol. 69(10), pp. 7270-7276, Oct. 2024</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tac.2024.3397159" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Duality of ensemble systems">Cite</button></div></li>
+<li class="project-publication"><h3>Moment-based ensemble control</h3>
+<p class="project-publication-authors">Vignesh Narayanan, Wei Zhang, and Jr-Shin Li</p><p>Preprint, 2020</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://arxiv.org/abs/2009.02646" target="_blank" rel="noopener">arXiv:2009.02646</a><button class="project-chip-link" type="button" data-cite="Moment-based ensemble control">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>

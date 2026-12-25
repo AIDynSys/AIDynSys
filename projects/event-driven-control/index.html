@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lock>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event-Driven Learning and Control | AIDynSys</title>
+<meta name="description" content="Controllers for interconnected systems that learn while running, and use new measurements only when something has changed enough to matter.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Event-Driven Learning and Control | AIDynSys">
+<meta property="og:description" content="Controllers for interconnected systems that learn while running, and use new measurements only when something has changed enough to matter.">
+<meta property="og:image" content="https://aidynsys.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/site.css?v=58708068">
+<script src="../../js/theme.js?v=29a96012"></script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="brand" href="../../index.html"><img src="../../img/logo-mark.webp" alt="AIDynSys home" width="60" height="32"></a>
+<nav id="menu"><a href="../../research.html" aria-current="page">Research</a><a href="../../publications.html">Publications</a><a href="../../people.html">People</a><a href="../../news.html">News</a><a href="../../resources.html">Resources</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark"></button><button class="ic menu-b" id="menu-b" aria-expanded="false" aria-controls="menu">Menu</button></div></header>
+<main class="project-shell">
+<section class="project-hero"><div class="container">
+<a class="project-back-link" href="../../research.html">All projects</a>
+<div class="project-tag-list"><span class="project-tag">Cyber-Physical Systems</span><span class="project-tag">Event-Triggered Control</span><span class="project-tag">Reinforcement Learning</span></div>
+<h1 class="project-title">Event-Driven Learning and Control</h1>
+<p class="project-subtitle">Controllers for interconnected systems that learn while running, and use new measurements only when something has changed enough to matter.</p>
+<p class="project-authors">Vignesh Narayanan, Sarangapani Jagannathan</p>
+<div class="project-badge-list"><span class="project-badge">IEEE Transactions on Cybernetics 2018</span><span class="project-badge">IEEE TNNLS 2018</span></div>
+<div class="project-link-row project-link-row-hero"><a class="project-link-button project-link-button-primary" href="https://doi.org/10.1109/tcyb.2017.2741342" target="_blank" rel="noopener">Paper</a><a class="project-link-button" href="https://pubmed.ncbi.nlm.nih.gov/28885167/" target="_blank" rel="noopener">PubMed</a></div>
+</div></section>
+<section class="project-body"><div class="container project-content">
+<section class="project-section" id="overview"><h2>Overview</h2>
+<p>Cyber-physical systems are made of many connected parts that share a communication network. Sending every measurement all the time wastes that network, and the exact behavior of the parts is often not known in advance.</p>
+<p>We designed a distributed controller that learns the behavior of each subsystem and a near-optimal control policy at the same time. Measurements are sent only at events, when a condition derived from stability theory says they are needed.</p>
+<p>A related paper covers systems whose behavior is known but whose states cannot all be measured. There, an observer at each subsystem recovers the missing states from the available outputs.</p>
+<figure class="project-figure plain"><img src="../../img/works/Systems.svg" alt="Block diagram: a system with an event-triggered sensor, a data history, and a controller with learning rules at and between events" data-project-lightbox><figcaption>Data reaches the controller only when an event is triggered. The controller also keeps learning between events from its data history.</figcaption></figure>
+</section>
+<section class="project-section" id="results"><h2>Approach and results</h2>
+<div class="project-grid-2 pair">
+<article class="project-card"><span class="project-card-kicker">Learning the unknown dynamics</span><p>Neural networks act as identifiers that learn how each subsystem behaves.</p></article>
+<article class="project-card"><span class="project-card-kicker">Learning at and between events</span><p>A hybrid learning scheme approximates the optimal value function from event-based data.</p></article>
+<article class="project-card"><span class="project-card-kicker">Exploring while running</span><p>The identifiers are used to explore online, which lowers the overall cost in return for extra computation early on.</p></article>
+<article class="project-card"><span class="project-card-kicker">Stability</span><p>System states and learning errors are shown to stay within a bounded region, and simulations support the analysis.</p></article>
+</div></section>
+<section class="project-section" id="publications"><h2>Publications</h2>
+<ul class="project-publication-list"><li class="project-publication"><h3>Event-triggered distributed control of nonlinear interconnected systems using online reinforcement learning with exploration</h3>
+<p class="project-publication-authors">Vignesh Narayanan and Sarangapani Jagannathan</p><p>IEEE Transactions on Cybernetics, vol. 48(9), pp. 2510-2519, 2018</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tcyb.2017.2741342" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Event-triggered distributed control of nonlinear interconnected systems using online">Cite</button></div></li>
+<li class="project-publication"><h3>Event-triggered distributed approximate optimal state and output control of affine nonlinear interconnected systems</h3>
+<p class="project-publication-authors">Vignesh Narayanan and Sarangapani Jagannathan</p><p>IEEE Transactions on Neural Networks and Learning Systems, vol. 29(7), pp. 2846-2856, 2018</p>
+<div class="project-publication-links"><a class="project-chip-link" href="https://doi.org/10.1109/tnnls.2017.2693205" target="_blank" rel="noopener">DOI</a><button class="project-chip-link" type="button" data-cite="Event-triggered distributed approximate optimal state">Cite</button></div></li>
+</ul></section>
+</div></section></main>
+<footer class="foot" id="contact"><div class="wrap"><div><h2>Contact</h2><a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br><a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a><br><a href="https://linkedin.com/in/vignar">LinkedIn</a><br><a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a></div><div><h2>Visit us</h2>Science and Technology Building, 5th Floor<br>AI Institute, UofSC (AIISC)<br>1112 Greene St., Columbia, SC 29208</div></div></footer>
+<div class="project-lightbox" id="project-lightbox" hidden><button class="project-lightbox-close" type="button" aria-label="Close image view">&times;</button><img class="project-lightbox-image" id="project-lightbox-image" alt=""></div>
+<script src="../../js/project-lightbox.js?v=425f70e5"></script>
+<script src="../../data/publications.js?v=09fa6ac5"></script>
+<script src="../../js/cite.js?v=cf9ee42a"></script>
+<script src="../../js/background.js?v=2991daf1"></script>
+</body>
+</html>
