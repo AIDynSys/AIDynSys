@@ -164,7 +164,7 @@
         ctx.fill();
 
         ctx.fillStyle = color === COLORS.agentB ? "#0a1320" : "#ffffff";
-        ctx.font = "bold " + Math.max(12, radius) + "px Open Sans, Arial, sans-serif";
+        ctx.font = "bold " + Math.max(12, radius) + "px Palatino Linotype, Palatino, Georgia, serif";
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText(label, x, y + 1);
@@ -183,7 +183,7 @@
         ctx.strokeRect(x, y, size, size);
 
         ctx.fillStyle = COLORS.alert;
-        ctx.font = "bold " + Math.max(13, layout.cell * 0.4) + "px Open Sans, Arial, sans-serif";
+        ctx.font = "bold " + Math.max(13, layout.cell * 0.4) + "px Palatino Linotype, Palatino, Georgia, serif";
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText("!", x + size / 2, y + size / 2);
@@ -201,7 +201,7 @@
 
         if (label) {
             ctx.fillStyle = color;
-            ctx.font = "11px Open Sans, Arial, sans-serif";
+            ctx.font = "11px Palatino Linotype, Palatino, Georgia, serif";
             ctx.textAlign = "center";
             ctx.textBaseline = "bottom";
             ctx.fillText(label, x + layout.cell / 2, y + layout.cell - 5);
@@ -219,7 +219,7 @@
         ctx.fillStyle = COLORS.panel;
         ctx.fillRect(0, layout.height - barHeight, layout.width, barHeight);
         ctx.fillStyle = COLORS.text;
-        ctx.font = "13px Open Sans, Arial, sans-serif";
+        ctx.font = "13px Palatino Linotype, Palatino, Georgia, serif";
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
 
