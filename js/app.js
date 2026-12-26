@@ -30,9 +30,9 @@ $('q').oninput=e=>{F.q=e.target.value.trim();pubs()};$('kind').onchange=e=>{F.k=
 $('years').onclick=e=>{const b=e.target.closest('button');if(!b)return;const y=+b.dataset.y;F.y=F.y===y?0:y;pubs();$('years').querySelector(`[data-y="${y}"]`).focus()};
 sync()}
 /* people */
-if($('team')){/* group by highest degree: B.S., M.S., Ph.D. */const deg=(L,i,f)=>['B.S.','M.S.','Ph.D.'].map((d,k,D)=>[d,L.filter(p=>D.filter(x=>p[i].includes(x)).pop()===d)]).filter(g=>g[1].length).map(g=>`<h3 class="st">${g[0]}</h3>`+f(g[1])).join('');
+if($('team')){/* group by highest degree; current students Ph.D. first, past collaborators B.S. first */const deg=(L,i,f,down)=>{const G=['B.S.','M.S.','Ph.D.'].map((d,k,D)=>[d,L.filter(p=>D.filter(x=>p[i].includes(x)).pop()===d)]).filter(g=>g[1].length);return(down?G.reverse():G).map(g=>`<h3 class="st">${g[0]}</h3>`+f(g[1])).join('')};
 const team=g=>{press($('ptabs'),$('ptabs').children[g]);$('team').hidden=!!g;$('past').hidden=!g};[...$('ptabs').children].forEach((b,i)=>b.onclick=()=>team(i));team(0);
-$('team').innerHTML=deg(PEOPLE,2,L=>'<div class="team">'+L.map(p=>`<div><img src="img/team/${p[1]}.webp" alt="" loading="lazy" width="360" height="360"><strong>${p[4]?`<a href="${p[4]}">${E(p[0])}</a>`:E(p[0])}</strong><small class="meta">${E(p[2])}</small><small class="meta">${E(p[3])}</small></div>`).join('')+'</div>');
+$('team').innerHTML=deg(PEOPLE,2,L=>'<div class="team">'+L.map(p=>`<div>${p[1]?`<img src="img/team/${p[1]}.webp" alt="" loading="lazy" width="360" height="360">`:`<div class="noimg" aria-hidden="true">${p[0].split(' ').map(w=>w[0]).join('')}</div>`}<strong>${p[4]?`<a href="${p[4]}">${E(p[0])}</a>`:E(p[0])}</strong><small class="meta">${E(p[2])}</small><small class="meta">${E(p[3])}</small></div>`).join('')+'</div>',1);
 $('past').innerHTML=deg(PAST,1,L=>'<ul class="list">'+L.map(p=>`<li><strong>${p[4]?`<a href="${p[4]}">${E(p[0])}</a>`:E(p[0])}</strong>, ${E(p[1])}<small>${E(p[2])}</small>${p[3]?`<small>${E(p[3])}</small>`:''}</li>`).join('')+'</ul>');
 }
 /* news */

@@ -1,7 +1,7 @@
 // One line per update, newest first. d date, k kind (Paper, Award, Funding, People, Event, News), h text (HTML allowed)
 window.NEWS = [
   {"d": "2026-12-24", "k": "Event", "h": "Special session accepted at IJCNN 2027 in Cape Town: <a href=\"https://ijcnn.org/2027/authors/special-sessions#session-system-theoretic-approaches-to-learning-7-0-embodied-ai-and-safety-in-collaborative\">System-Theoretic Approaches to Learning 7.0: Embodied AI and Safety in Collaborative Systems</a>, organized with Krishnan Raghavan (Argonne National Laboratory) and Avimanyu Sahoo (University of Alabama in Huntsville)."},
-  {"d": "2026-12-01", "k": "People", "h": "Sofia Bacha joined our team."},
+  {"d": "2026-12-01", "k": "People", "h": "Sofia Bacha joined our team as a senior B.S. student and will start as an M.S. student in January 2027."},
   {"d": "2026-11-20", "k": "Event", "h": "We organized a minisymposium, <a href=\"https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89782\">Systems-Theoretic Approaches to Learning 5.0: Dynamics, Stability, and Control of Generative Models</a> (MS181), at the SIAM Conference on Mathematics of Data Science (MDS26) in Salt Lake City, Utah."},
   {"d": "2026-07-15", "k": "Paper", "h": "Paper accepted for publication and presentation in the 2026 IEEE Conference on Decision and Control (CDC): “Stealthy Reward Poisoning in Continuous-Time LTI Systems: Exploiting Algebraic Riccati Structure in Integral RL” (with Avimanyu Sahoo)."},
   {"d": "2026-06-15", "k": "Paper", "h": "Bharath Muppasani, Risha Patel, Biplav Srivastava, and Vignesh Narayanan, “HI-MAPF – Towards Resource-Efficient Multi-Agent Deployment,” accepted for publication and presentation in <em>IROS 2026</em>."},

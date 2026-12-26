@@ -33,6 +33,7 @@ window.AREAS = [
   ['Neuroscience & health','Neural dynamics, neurodevelopment and health data.']
 ];
 window.PEOPLE = [
+  ['Sofia Bacha','','B.S. (senior)','Starting as an M.S. student in January 2027',''],
   ['Bharath Muppasani','Bharath','Ph.D., Computer Science','Planning, opinion networks, multi-agent systems','https://bharathmuppasani.github.io/'],
   ['Protik Nag','Protik_Nag','Ph.D., Computer Science','Continual learning, adaptation','https://www.linkedin.com/in/protik-nag-626646147/'],
   ['Ritirupa Dey','Ritirupa_Dey','Ph.D., Computer Science','Robotics, embodied AI','https://www.linkedin.com/in/ritirupa-dey-7524b9209/']
